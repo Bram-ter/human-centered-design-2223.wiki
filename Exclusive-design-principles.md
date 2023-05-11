@@ -1,5 +1,3 @@
-# Exclusive Design Principles
-
 #### 1. Provide a unique experience
 Aangezien ik bij het eerste interview van Nicolette had gehoord dat zij een tablet gebruikte om haar laptop te besturen wist ik dat ik iets moest gaan maken dat te besturen moest worden met tikken, en grote raakvlakken. Ook was een van haar grootste ergennissen lang moeten scrollen. 
 
