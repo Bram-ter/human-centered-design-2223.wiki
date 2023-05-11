@@ -1,7 +1,7 @@
 # Sidebar
 
-* [Kennismaking en onderzoek](https://github.com/Bram-ter/human-centered-design-2223/wiki/kennismaking-onderzoek)
-* [Eerste test](https://github.com/Bram-ter/human-centered-design-2223/wiki/eerste-test)
-* [Tweede test](https://github.com/Bram-ter/human-centered-design-2223/wiki/tweede-test)
-* [Exclusive design principles](https://github.com/Bram-ter/human-centered-design-2223/wiki/design-principles)
-* [Conclusie](https://github.com/Bram-ter/human-centered-design-2223/wiki/conclusie)
+* [Kennismaking en onderzoek](https://github.com/Bram-ter/human-centered-design-2223/wiki/Exclusive-design-principles)
+* [Eerste test](https://github.com/Bram-ter/human-centered-design-2223/wiki/Eerste-test)
+* [Tweede test](https://github.com/Bram-ter/human-centered-design-2223/wiki/Tweede-test)
+* [Exclusive design principles](https://github.com/Bram-ter/human-centered-design-2223/wiki/Design-principles)
+* [Conclusie](https://github.com/Bram-ter/human-centered-design-2223/wiki/Conclusie)
