@@ -1,4 +1,4 @@
-# Welkom op mijn wiki van het vak Human Centered Design
+## Welkom op mijn wiki van het vak Human Centered Design
 
 Hierin zie je wat ik de afgelopen weken tijdens vak heb getest en welke bevindingen ik op heb gedaan.
 
