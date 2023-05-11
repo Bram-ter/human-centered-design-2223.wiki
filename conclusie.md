@@ -1,5 +1,9 @@
-# Welcome to the human-centered-design-2223 wiki!
+# Conclusie
 
-Welkom op mijn wiki van het vak Human Centered Design. Hierin zie je wat ik de afgelopen weken tijdens vak heb getest en welke bevindingen ik op heb gedaan.
+Deze afgelopen drie weken ben ik bezig geweest met het proberen te begrijpen van Nicolette haar pijnpunten bij het gebruiken van technologie. Bij mijn vorige minor heb ik een soortgelijke opdracht gedaan als deze, die opdracht was om het fietsparkeerprobleem in Amsterdam op te lossen. Ook veel onderzoek dus, maar daar focus je je op een ruimer publiek en niet 1 specifiek persoon. 
 
-## Inhoudsopgave
+Ook de testen verliepen een stuk anders. Bij mijn vorige minor heb ik veel testen gedaan met mensen die ik niet kende en die ik ook niet meer zou zien. Hierdoor was het minder persoonlijk en kreeg ik vaak ook minder input. Maar nu heb ik gezien dat het een op een testen met iemand waar je een product specifiek voor gaat maken heel anders is.
+
+Je houd je dus niet bezig met uitzoeken van hoe een probleem van meerdere invalshoeken aan word gekeken, maar alleen vanuit Nicolette haar oogpunt. Lang moeten scrollen, haar ledematen niet heel precies meer kunnen gebruiken en externe tools moeten gebruiken omdat ze niet anders zijn allemaal belangrijke insights die ik afgelopen weken op heb gedaan.
+
+Hierbij heb ik deze weken ook gekeken wat de pijnpunten op zou kunnen lossen, maar ook misschien verzachten. Dit heb ik gedaan doormiddel van testen en kijken wat voor haar werkt. Wat werkt goed voor in een bepaalde context en waar heeft ze nou echt meerwaarde aan. Dit bleek nog even moeilijk in het begin maar ging later een stuk beter omdat ik toch iets directs voor haar aan het maken was. Uiteindelijk vind ik dat ik een eindproduct neer heb gezet waar zij vooruit mee zou kunnen en zij ook meerwaarde in kan vinden. 

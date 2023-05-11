@@ -1,5 +1,26 @@
-# Welcome to the human-centered-design-2223 wiki!
+# Exclusive Design Principles
 
-Welkom op mijn wiki van het vak Human Centered Design. Hierin zie je wat ik de afgelopen weken tijdens vak heb getest en welke bevindingen ik op heb gedaan.
+#### 1. Provide a unique experience
+Aangezien ik bij het eerste interview van Nicolette had gehoord dat zij een tablet gebruikte om haar laptop te besturen wist ik dat ik iets moest gaan maken dat te besturen moest worden met tikken, en grote raakvlakken. Ook was een van haar grootste ergennissen lang moeten scrollen. 
 
-## Inhoudsopgave
+Door een toepassing te ontwerpen met grote knoppen en twee buttons waarmee ze zou scrollen probeerde ik haar pijnpunten te verwerken in een oplossing die haar zou helpen bij het surfen van het web. 
+
+#### 2. Ignore situation
+Door een interface te maken met grote knoppen wist ik dat dit van toepassing zou zijn op alle apparaten die zij gebruikte, mobiel en laptop en dan onafhankelijk van of er een tablet bijzat of niet. 
+
+Ook was mijn toepassing iets wat ze nog niet eerder had gebruikt of gezien, hierdoor moest ze eerst even zoeken en zag zij dingen compleet over het hoofd. Door haar het uit te laten zoeken en hier en daar een hint te geven kwam ze er al gauw achter en vond ze het heel fijn werken eenmaal uitgezocht.
+
+#### 3. Be inconsistent/innovative
+Aan Nicolettes reactie tijdens de test kon ik zien dat de interface die ik voor haar had gemaakt nieuw was voor haar. Ze moest even een goede tijd kijken wat alles nou deed en wat er bij was gekomen. 
+
+#### 4. Take control
+Bij het verzinnen van een oplossing voor Nicolette kwamen er meteen een paar technieken naar boven die ik zou kunnen gebruiken. Door bijvoorbeeld de intersection observer te gebruiken kon ik makkelijk het scrollen laten realiseren, of scroll-snap voor het fijner scorllen. Door scroll-snap hoeft ze ook geen grote bewegingen meer te maken om te scrollen. Wat haar ook weer enorm helpt, en dat gewoon met ingebouwde css functies en browser apis.
+
+#### 5. Offer the best possible solution
+Tijdens de tests kwamen ik achter de moeite dat het kost voor Nicolette om een stukje tekst te selecteren, daarom ook de tekentablet. Dit was iets wat ik na de eerste test zag, en daarom heb ik er bij mijn tweede test dus voor gekozen om grote buttons te maken zodat deze met haar Axonale polyneuropathie nog steeds makkelijk klikbaar zijn, ookal moet ze dan even mikken.
+
+#### 6. Prioritise identity
+Bij het maken van het prototype wilde ik geen placebo lorem ipsum tekst gebruiken om het voor Nicolette zo leuk en duidelijk mogelijk te houden. Daarom heb ik teksten en titels gekozen die over bepaalde relevante onderwerpen gingen, zodat zij daadwerkelijk iets te lezen had wat zij interessant vind.
+
+#### 7. Add nonsense
+Ik vond het jammer dat ze hem niet heeft gevonden maar door helemaal naar beneden te scrollen op mijn pagina kon je een button vinden die een regenboog party zou geven, gewoon voor de leuk. Ik denk dat ze het een leuke toevoeging had gevonden als ze hem had gevonden.
