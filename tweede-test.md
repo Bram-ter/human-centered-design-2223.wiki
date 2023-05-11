@@ -1,5 +1,3 @@
-# De tweede test
-
 ## Resultaten uit tweede test
 
 Deze week heb ik een prototype gemaakt waarmee Nicolette niet meer lange sleep handelingen hoeft te verrichten, en bestaat een groot deel van de interface uit knoppen waar ze een keer op hoeft te drukken. Ik heb hiermee de volgende pijnpunten op proberen te lossen:
