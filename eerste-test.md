@@ -1,5 +1,3 @@
-# De eerste test
-
 ## Resultaten uit eerste test
 
 Bij de eerste test kon ik zien hoe zij te werk zou gaan bij het bedienen van een website/prototype. In mijn eerste prototype heb ik gekeken hoe zij precies tekst zou selecteren, en hoe zij deze kopieert en plakt met een tablet. Hoewel het niet haar eigen laptop setup is, heb ik zo goed mogelijk dit na proberen te bootsen. 
