@@ -1,5 +1,3 @@
-# Eerste kennis making en onderzoek
-
 ## Inzichten uit onderzoek/interview
 
 Bij het interview dat we hebben afgelegd met Nicolette bleek haar grootste pijnpunt dat ze het lange scrollen het grootste probleem vond bij het gebruik van haar computer. Zij nam haar eigen laptop als voorbeeld. Hierop wil zij vaak bestanden verslepen en verplaatsen, dit gaat vrijwel niet met haar beperking. Als ze het had over het bedienen van haar apparaten kwam al gauw de term "mikken" naar boven, hiermee bedoelde ze dat ze dan letterlijk met haar hand aan het mikken is om een bepaald element te selecteren op een device (in dit geval haar mobiel). 
