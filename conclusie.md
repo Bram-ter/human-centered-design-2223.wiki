@@ -1,4 +1,4 @@
-# Conclusie
+## Conclusie
 
 Deze afgelopen drie weken ben ik bezig geweest met het proberen te begrijpen van Nicolette haar pijnpunten bij het gebruiken van technologie. Bij mijn vorige minor heb ik een soortgelijke opdracht gedaan als deze, die opdracht was om het fietsparkeerprobleem in Amsterdam op te lossen. Ook veel onderzoek dus, maar daar focus je je op een ruimer publiek en niet 1 specifiek persoon. 
 
